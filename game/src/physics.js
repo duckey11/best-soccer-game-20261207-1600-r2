@@ -133,6 +133,6 @@ export function keepBallInPlay(ball) {
   const m = 26; // margin outside the pitch where the ball may travel
   if (ball.y < PITCH.y - m) { ball.y = PITCH.y - m; ball.vy = Math.abs(ball.vy) * 0.4; }
   if (ball.y > PITCH.y + PITCH.h + m) { ball.y = PITCH.y + PITCH.h + m; ball.vy = -Math.abs(ball.vy) * 0.4; }
-  if (ball.x < PITCH.x - GOAL_MOUTH * 0 && ball.x < PITCH.x - 40) { ball.x = PITCH.x - 40; ball.vx = Math.abs(ball.vx) * 0.4; }
+  if (ball.x < PITCH.x - 40) { ball.x = PITCH.x - 40; ball.vx = Math.abs(ball.vx) * 0.4; }
   if (ball.x > PITCH.x + PITCH.w + 40) { ball.x = PITCH.x + PITCH.w + 40; ball.vx = -Math.abs(ball.vx) * 0.4; }
 }
